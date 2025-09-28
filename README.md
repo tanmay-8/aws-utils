@@ -210,14 +210,7 @@ aws-utils/
 ├── app.js                 # Main Express application
 ├── package.json          # Dependencies and scripts
 ├── README.md             # This file
-├── jsontocsv.py          # Python utility for CSV conversion
-├── credentials/          # Generated CSV files with user credentials
-│   ├── atharv.csv
-│   ├── gaurav.csv
-│   ├── parag.csv
-│   ├── sandesh.csv
-│   ├── satej.csv
-│   └── shreyas.csv
+├── jsontocsv.py 
 └── lib/                  # Core functionality modules
     ├── IAM.js            # IAM operations
     ├── ec2.js            # EC2 operations
@@ -263,35 +256,3 @@ Ensure your AWS accounts have the following permissions:
 - **Destructive Operations**: Many endpoints perform bulk deletion operations - use with caution
 - **Password Generation**: Automatically generates secure passwords for IAM users
 - **Credential Storage**: User credentials are exported to CSV files in the `credentials/` directory
-
-## 🔍 Error Handling
-
-All endpoints include comprehensive error handling:
-- Detailed error messages in response
-- Console logging for debugging
-- 500 status codes for server errors
-- Graceful handling of AWS service errors
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly (especially with AWS operations)
-5. Submit a pull request
-
-## ⚖️ License
-
-This project is licensed under the ISC License.
-
-## ⚠️ Disclaimer
-
-This tool performs destructive operations on AWS resources. Always test in a development environment first and ensure you have proper backups. Use at your own risk.
-
-## 📞 Support
-
-For issues and questions:
-1. Check the console logs for detailed error messages
-2. Verify AWS credentials and permissions
-3. Ensure all required configuration files are present
-4. Test with a single account before multi-account operations
