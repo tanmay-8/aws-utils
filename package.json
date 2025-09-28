@@ -1,13 +1,20 @@
 {
-  "name": "aws",
+  "name": "aws-utils",
   "version": "1.0.0",
+  "description": "A comprehensive Node.js Express API for managing AWS resources across multiple accounts, including IAM, EC2, Lambda, and S3 operations",
   "main": "app.js",
   "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "",
+  "keywords": ["aws", "api", "iam", "ec2", "lambda", "s3", "bulk-operations", "multi-account"],
+  "author": "tanmay-8",
   "license": "ISC",
-  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tanmay-8/aws-utils.git"
+  },
   "dependencies": {
     "@aws-sdk/client-ec2": "^3.665.0",
     "@aws-sdk/client-iam": "^3.662.0",
